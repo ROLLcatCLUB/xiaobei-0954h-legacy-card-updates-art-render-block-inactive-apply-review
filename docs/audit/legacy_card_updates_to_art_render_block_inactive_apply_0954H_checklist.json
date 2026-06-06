@@ -1,0 +1,55 @@
+{
+  "stage_id": "0954H_LEGACY_CARD_UPDATES_ART_RENDER_BLOCK_INACTIVE_APPLY",
+  "checklist": [
+    {
+      "id": "inactive_apply_assets_created",
+      "status": "PASS",
+      "evidence": "compatibility/card_updates/legacy_card_updates_art_render_block_inactive_apply_0954H.json and subject_packs/art/render_plans/inactive_art_render_plan_0954H_qinglv_legacy_compat.json are created."
+    },
+    {
+      "id": "legacy_card_blocks_preserved",
+      "status": "PASS",
+      "evidence": "12 legacy_card_block entries are preserved from the 0954G compatibility sample."
+    },
+    {
+      "id": "candidate_patch_preserved",
+      "status": "PASS",
+      "evidence": "1 candidate_patch_block is preserved, with provider_called_in_source_fixture=true and provider_called_in_0954H=false."
+    },
+    {
+      "id": "review_and_status_blocks_preserved",
+      "status": "PASS",
+      "evidence": "1 review_gate_block and 1 status_summary_block are present."
+    },
+    {
+      "id": "actions_inert",
+      "status": "PASS",
+      "evidence": "Actions are inert descriptors with enabled=false and executes_runtime=false."
+    },
+    {
+      "id": "runtime_boundary",
+      "status": "PASS",
+      "evidence": "compatibility_runtime_imported=false and component_grid_behavior_changed=false."
+    },
+    {
+      "id": "forbidden_surfaces_untouched",
+      "status": "PASS",
+      "evidence": "No index.html, frontend runtime, backend, endpoint, provider, memory, Feishu, scoring, export, deploy, or seal changes."
+    },
+    {
+      "id": "legacy_fixtures_not_moved",
+      "status": "PASS",
+      "evidence": "0952F and 0952G fixture paths and content are used as read-only sources."
+    },
+    {
+      "id": "static_checks",
+      "status": "PASS",
+      "evidence": "py_compile validator and node --check on JS fixtures are required by validator."
+    },
+    {
+      "id": "zip_manifest_aligned",
+      "status": "PASS",
+      "evidence": "ZIP/manifest path parity, SHA256 parity, path safety, and forbidden secret/student-data patterns are checked."
+    }
+  ]
+}
